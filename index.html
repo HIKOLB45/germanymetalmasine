@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Germany Metal Masine — Silver Exchange</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-luxon"></script>
+<script src="https://cdn.jsdelivr.net/npm/luxon"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Germany Metal Masine — Silver (XAG/USD)</h1>
+  <div class="controls">
+    <select id="language-select">
+      <option value="en">English</option>
+      <option value="de">Deutsch</option>
+      <option value="ua">Українська</option>
+    </select>
+    <button id="theme-toggle">Dark Mode</button>
+    <select id="chart-type">
+      <option value="line">Line</option>
+      <option value="candlestick">Candlestick</option>
+      <option value="bar">Bar</option>
+    </select>
+    <select id="timeframe">
+      <option value="1h">1H</option>
+      <option value="4h">4H</option>
+      <option value="1d">1D</option>
+    </select>
+  </div>
+</header>
+
+<main>
+  <section id="price-info">
+    <div>Current Price:</div>
+    <div id="current-price">$--</div>
+    <div id="price-status">Initializing...</div>
+  </section>
+
+  <section id="chart-section">
+    <canvas id="price-chart"></canvas>
+  </section>
+
+  <section id="market-overview" class="info-box">
+    <h2>Market Overview</h2>
+    <ul>
+      <li>Open: <span id="open-price">—</span></li>
+      <li>High: <span id="high-price">—</span></li>
+      <li>Low: <span id="low-price">—</span></li>
+      <li>Volume: <span id="volume">—</span></li>
+    </ul>
+  </section>
+
+  <section id="trading-tips" class="info-box">
+    <h2>Trading Tips</h2>
+    <p id="tip-text">Use indicators and watch trends carefully.</p>
+    <button id="buy-btn">Buy</button>
+    <button id="sell-btn">Sell</button>
+  </section>
+</main>
+
+<footer>
+  &copy; 2026 Germany Metal Masine
+</footer>
+</body>
+</html>
